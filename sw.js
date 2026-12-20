@@ -2,7 +2,7 @@
    - La página de entrada: primero internet (4 s); si no hay, la copia guardada.
    - Íconos, tipografías y ayudas: copia guardada.
    - Los datos (app.bin y version.json) los guarda la propia página en "elcloset-datos", cifrados. */
-const CACHE = 'elcloset-shell-9cef3110-202612200425';
+const CACHE = 'elcloset-shell-e31db014-202612202157';
 const DATOS = 'elcloset-datos';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './icon-maskable-512.png', './apple-touch-icon.png', './fonts/fonts.css', './vendor/fflate.js',
